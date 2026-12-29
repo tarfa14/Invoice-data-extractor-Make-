@@ -62,12 +62,18 @@ Setup Instructions (~3 Minutes)
 • Click the More (...) menu on the bottom toolbar -> Import Blueprint, and upload Invoice_Data_Extractor_Template.json.
 
 • Connect your accounts and configure your modules:
-	- Both Gmail Modules (2 total): Connect your Gmail account in Module 1 (Watch Emails) and Module 6 (Send an Email on the "Large" route).
-	- Alert Email Recipient: In Module 6 (Gmail - Send an Email), replace the placeholder your-email@example.com in the To field with your own email address.
-	- All 5 Google Sheets Modules: Connect your Google account and select your copied Invoice Register spreadsheet in:
-		* Module 11 (Search Rows duplicate check) before the Router
-		* All four Add a Row modules (top Needs review route, middle Normal route, bottom Large route, and the Error handler route)
-	- AI Module (Module 2): Connect your Make AI Toolkit (or preferred LLM connection).
+
+- Both Gmail Modules (2 total): Connect your Gmail account in Module 1 (Watch Emails) and Module 6 (Send an Email on the "Large" route).
+  
+- Alert Email Recipient: In Module 6 (Gmail - Send an Email), replace the placeholder your-email@example.com in the To field with your own email address.
+
+-  All 5 Google Sheets Modules: Connect your Google account and select your copied Invoice Register spreadsheet in:
+
+	* Module 11 (Search Rows duplicate check) before the Router
+	 
+	* All four Add a Row modules (top Needs review route, middle Normal route, bottom Large route, and the Error handler route)
+ 
+	* AI Module (Module 2): Connect your Make AI Toolkit (or preferred LLM connection).
    
 4. Click Save.
 
