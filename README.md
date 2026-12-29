@@ -38,8 +38,9 @@ Setup Instructions (~3 Minutes)
 1. Copy the Invoice Tracker Sheet
 
 • Click here to make your own private copy in Google Drive: https://docs.google.com/spreadsheets/d/13V9TMCvqmL8ZSPd911gCocHMn5SNc4IcR1TU97ZjOuo/copy
+
 • Keep the main tab named Invoice Register and the second tab named Overdue so column mappings and formulas align automatically.
-• (Tip: Once your copy opens, copy your own Spreadsheet ID from the URL bar—the string between /d/ and /edit—if you prefer pasting it manually into Make.)
+• (Tip: Once your copy opens, copy your own Spreadsheet ID from the URL bar, the string between /d/ and /edit, if you prefer pasting it manually into Make.)
 • It may look something like this: "13V9TMCvqmL8ZSPd911gCocHMn5SNc4IcR1TU97ZjOuo"
 • When in Make, go to modules 5, 8, and 7, and under the "Search Method" tab, click the drop-down until you see the "Enter manually" option. Click it, and you should see a new drop-down just below that asks for the Spreadsheet ID. That is where you paste the URL above.
 
