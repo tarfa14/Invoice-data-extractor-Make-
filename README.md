@@ -11,7 +11,7 @@ Supplier invoices often arrive as emails with key details buried in free text. M
 
 * **Duplicate Invoice Prevention:** Checks existing rows in Google Sheets by matching both **Supplier** (Column B) and **Invoice Number** (Column C) before routing, automatically skipping repeat emails.
   
-* **Overdue Tracking & Highlighting:** Added conditional formatting on `Invoice Register` (`A2:I1000`) to highlight unpaid past-due rows in red, plus an **`Overdue`** summary tab that dynamically calculates days overdue.
+* **Overdue Tracking & Highlighting:** Added conditional formatting on `Invoice Register` (`A2:I029`) to highlight unpaid past-due rows in red, plus an **`Overdue`** summary tab that dynamically calculates days overdue.
 
 * **Cleaner Alert Formatting:** Fixed the high-value email alert template so the `Supplier:` label displays cleanly alongside the extracted supplier name.
 
