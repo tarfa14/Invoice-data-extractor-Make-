@@ -40,8 +40,11 @@ Setup Instructions (~3 Minutes)
 • Click here to make your own private copy in Google Drive: https://docs.google.com/spreadsheets/d/13V9TMCvqmL8ZSPd911gCocHMn5SNc4IcR1TU97ZjOuo/copy
 
 • Keep the main tab named Invoice Register and the second tab named Overdue so column mappings and formulas align automatically.
+
 • (Tip: Once your copy opens, copy your own Spreadsheet ID from the URL bar, the string between /d/ and /edit, if you prefer pasting it manually into Make.)
+
 • It may look something like this: "13V9TMCvqmL8ZSPd911gCocHMn5SNc4IcR1TU97ZjOuo"
+
 • When in Make, go to modules 5, 8, and 7, and under the "Search Method" tab, click the drop-down until you see the "Enter manually" option. Click it, and you should see a new drop-down just below that asks for the Spreadsheet ID. That is where you paste the URL above.
 
 (It is very important to note: you are not pasting the full URL, just the ID)
@@ -54,7 +57,9 @@ Setup Instructions (~3 Minutes)
 3. Import & Connect in Make.com
 
 • Log into Make.com (the free plan works) and click + Create a new scenario.
+
 • Click the More (...) menu on the bottom toolbar -> Import Blueprint, and upload Invoice_Data_Extractor_Template.json.
+
 • Connect your accounts and configure your modules:
 	- Both Gmail Modules (2 total): Connect your Gmail account in Module 1 (Watch Emails) and Module 6 (Send an Email on the "Large" route).
 	- Alert Email Recipient: In Module 6 (Gmail - Send an Email), replace the placeholder your-email@example.com in the To field with your own email address.
@@ -68,11 +73,16 @@ Setup Instructions (~3 Minutes)
 Testing & Known Quirks
 
 1. Wait for Inbox Delivery Before Running: After sending a test invoice email (or having it sent to you), wait until the email actually arrives in your Gmail INBOX before clicking Run once in Make.
+   
 2. Test Checklist:
+
 	• Normal Invoice (< 1,000): Logs 1 row with status Logged.
+
 	• Duplicate Invoice: Re-send the exact same supplier and invoice number -> blocked by the duplicate check (0 new rows added).
+
 	• High-Value Past-Due Invoice (>= 1,000): Logs 1 row with status Approval needed and sends 1 alert email.
-3. Note on Overdue Red Highlighting: Because incoming dates from the Make API can occasionally be stored as plain text strings in Google Sheets rather than numeric date values, a newly logged past-due row may not turn red (or appear on the Overdue tab) automatically until you double-click/re-enter the due date cell in Column E so Google Sheets parses it as a date.
+
+4. Note on Overdue Red Highlighting: Because incoming dates from the Make API can occasionally be stored as plain text strings in Google Sheets rather than numeric date values, a newly logged past-due row may not turn red (or appear on the Overdue tab) automatically until you double-click/re-enter the due date cell in Column E so Google Sheets parses it as a date.
 
   ---
 
